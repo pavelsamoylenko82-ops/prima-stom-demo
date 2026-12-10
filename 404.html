@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Страница не найдена - Прима-Стом</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#FAFAF8">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/styles.css">
+<script>document.documentElement.className = "js";</script>
+<script src="assets/config.js" defer></script>
+<script src="assets/app.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" translate="no">
+      <strong>Прима-Стом</strong>
+      <span>Молодечно</span>
+    </a>
+    <div class="header-actions">
+      <a class="header-phone" data-href="phones.primary.href" data-bind="phones.primary.label"></a>
+      <a class="btn btn-primary btn-sm" href="index.html#booking">Записаться</a>
+    </div>
+  </div>
+</header>
+
+<main class="not-found">
+  <div class="container page-inner">
+    <p class="not-found-code" aria-hidden="true">404</p>
+    <h1>Такой страницы нет</h1>
+    <p class="page-lead">Возможно, ссылка устарела. Записаться можно на главной или по телефону в рабочее время.</p>
+    <div class="cta-row page-actions">
+      <a class="btn btn-primary" href="index.html">На главную</a>
+      <a class="btn btn-ghost" data-href="phones.primary.href">Позвонить</a>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <p class="footer-brand">Прима-Стом</p>
+      <p class="footer-text"><span data-bind="legalName"></span>, УНП <span data-bind="unp"></span><br><span data-bind="address.line"></span></p>
+    </div>
+    <div class="footer-contacts">
+      <a data-bind="phones.primary.label" data-href="phones.primary.href"></a>
+      <a data-bind="phones.mobile.label" data-href="phones.mobile.href"></a>
+      <a data-href="links.instagram" target="_blank" rel="noopener">Instagram</a>
+    </div>
+    <div class="footer-legal">
+      <a href="privacy.html">Политика обработки персональных данных</a>
+      <p>© <span id="year">2026</span> <span data-bind="legalName"></span></p>
+    </div>
+  </div>
+</footer>
+
+<nav class="dock" aria-label="Быстрая связь">
+  <a class="btn btn-ghost" data-href="phones.primary.href">Позвонить</a>
+  <a class="btn btn-primary" data-href="links.viber">Viber</a>
+</nav>
+</body>
+</html>
