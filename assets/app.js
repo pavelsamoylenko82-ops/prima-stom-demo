@@ -89,15 +89,13 @@
   function initBooking() {
     var form = document.getElementById("bookingForm");
     var summary = document.getElementById("bookingSummary");
-    var status = document.getElementById("bookingStatus");
-    var viber = document.getElementById("viberBooking");
-    if (!form || !summary || !viber) return;
+    if (!form || !summary) return;
 
     var state = { reason: null, time: null };
 
     function paint() {
       if (state.reason && state.time) {
-        summary.textContent = state.reason + " · " + state.time + ". Нажмите «Записаться в Viber».";
+        summary.textContent = state.reason + " · " + state.time + ". Позвоните нам или напишите в Instagram.";
       } else if (state.reason) {
         summary.textContent = "Причина: " + state.reason + ". Осталось выбрать время.";
       } else if (state.time) {
@@ -112,35 +110,13 @@
       if (!input || input.type !== "radio") return;
       if (input.name === "reason") state.reason = input.value;
       if (input.name === "time") state.time = input.value;
-      if (status) status.textContent = "";
       paint();
     });
 
     form.addEventListener("reset", function () {
       state.reason = null;
       state.time = null;
-      if (status) status.textContent = "";
       paint();
-    });
-
-    viber.addEventListener("click", function (event) {
-      if (!state.reason || !state.time) {
-        event.preventDefault();
-        if (status) {
-          status.textContent = "Сначала выберите причину визита и удобное время.";
-        }
-        var missing = state.reason ? document.querySelector('input[name="time"]') : document.querySelector('input[name="reason"]');
-        if (missing) missing.focus({ preventScroll: false });
-        return;
-      }
-      var message = "Здравствуйте! Хочу записаться в «Прима-Стом». Причина: " +
-        state.reason + ". Удобное время: " + state.time + ".";
-      if (status) {
-        status.textContent = "Открываем Viber. Если чат не открылся, напишите: " + message;
-      }
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(message).catch(function () {});
-      }
     });
 
     paint();

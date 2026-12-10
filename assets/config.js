@@ -14,11 +14,9 @@ window.SITE = {
     geo: { lat: 54.310352, lng: 26.841517 }
   },
   phones: {
-    primary: { label: "+375 17 653-11-13", href: "tel:+375176531113" },
-    mobile: { label: "+375 44 768-02-79", href: "tel:+375447680279" }
+    primary: { label: "+375 17 653-11-13", href: "tel:+375176531113" }
   },
   links: {
-    viber: "viber://chat?number=%2B375447680279",
     instagram: "https://www.instagram.com/NATALIASENIUK8",
     yandexMaps: "https://yandex.by/maps/?ll=26.841517%2C54.310352&z=17&text=%D0%9C%D0%BE%D0%BB%D0%BE%D0%B4%D0%B5%D1%87%D0%BD%D0%BE%2C%20%D0%92%D0%BE%D0%BB%D1%8B%D0%BD%D1%86%D0%B0%2C%2012",
     yandexRoute: "https://yandex.by/maps/?rtext=~54.310352%2C26.841517&rtt=auto&z=17",
